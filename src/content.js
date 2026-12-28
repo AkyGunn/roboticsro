@@ -237,6 +237,33 @@ export const insulationData = {
   ],
   gallery: [
     {
+      title: 'Natírání gumoasfaltu',
+      category: 'Hydroizolace',
+      image:
+        'https://roboticsro.cz/wp-content/uploads/2023/05/975300ba6077e1db2d2968968c9dfccd_penetraci-nanasejte-valeckem-nebo-stetcem.jpg',
+    },
+    {
+      title: 'Nopová folie',
+      category: 'Hydroizolace',
+      image: 'https://roboticsro.cz/wp-content/uploads/2023/05/144068448525.jpg',
+    },
+    {
+      title: 'Zahřívání lepenky plamenem',
+      category: 'Hydroizolace',
+      image:
+        'https://roboticsro.cz/wp-content/uploads/2023/05/b3b54e292ab52358be81586d9de5cff0_pokladka-hydroizolace-spociva-v-natavovani-pasu-na-penetrovany-podklad.jpg',
+    },
+    {
+      title: 'Hotová hydroizolace',
+      category: 'Hydroizolace',
+      image: 'https://roboticsro.cz/wp-content/uploads/2023/05/featured_hydroceloploch-1084x653-1.jpg',
+    },
+    {
+      title: 'Střešní izolace',
+      category: 'Hydroizolace',
+      image: 'https://roboticsro.cz/wp-content/uploads/2023/05/810-seda-1-1.jpg',
+    },
+    {
       title: 'Systém zateplení obvodového zdiva',
       category: 'Tepelná izolace',
       image: `${base}images/izolace-1.jpg`,
