@@ -119,6 +119,21 @@ export const facadeLayers = [
 
 export const galleryItems = [
   {
+    title: 'Rodinný dům z ocelové konstrukce',
+    category: 'Ocelové domy',
+    image: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
+  },
+  {
+    title: 'Ocelový skelet rodinného domu',
+    category: 'Ocelové domy',
+    image: 'https://www.borabela.com/wp-content/uploads/2026/04/50d85567-e0d2-4b69-a161-51e1262a5714.jpg',
+  },
+  {
+    title: 'Montáž ocelové konstrukce domu',
+    category: 'Ocelové domy',
+    image: 'https://ocelis.cz/assets/images/frame-model.webp',
+  },
+  {
     title: 'Interiérové ocelové schody',
     category: 'Ocelové konstrukce',
     image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20200911_105735-scaled.jpg',
@@ -169,7 +184,7 @@ export const aboutData = {
   eyebrow: 'NÁŠ PŘÍBĚH',
   title: 'DOMY, KTERÉ ROSTOU S VÁMI',
   heroImage: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20200805_153231-scaled.jpg',
-  storyImage: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek4.jpg',
+  storyImage: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
   facadeImage: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek3.png',
   paragraphs: [
     'Robotic s.r.o. jsou českou firmou specializující se na návrh a výstavbu modulárních domů na klíč. Naše poslání je pomáhat rodinám k dostupnému bydlení, na které nemusí čekat roky. Plníme sny o vlastním bydlení, které spojuje moderní design, špičková a odolná technologie, funkčnost a udržitelnost.',
