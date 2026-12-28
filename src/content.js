@@ -9,7 +9,7 @@ export const company = {
   email: 'vasplot@seznam.cz',
   emailHref: 'mailto:vasplot@seznam.cz',
   office: {
-    label: 'Kancelář',
+    label: 'Kancelář – naše montážní kancelář',
     address: 'Podbabská 867/10, Praha 6 – Bubeneč',
     mapUrl: 'https://maps.google.com/?q=Podbabsk%C3%A1+867/10,+Praha+6+-+Bubene%C4%8D',
   },

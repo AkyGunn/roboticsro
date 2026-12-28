@@ -791,7 +791,7 @@ function Footer() {
             <div className="footer-title">Adresy</div>
             <ul className="footer-links">
               <li>
-                <strong>Kancelář:</strong> {company.office.address}
+                <strong>{company.office.label}:</strong> {company.office.address}
               </li>
               <li>
                 <strong>Dílna:</strong> {company.workshop.address}
