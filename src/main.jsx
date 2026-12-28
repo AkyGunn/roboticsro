@@ -443,8 +443,8 @@ function ContactPage() {
       <section className="page-hero">
         <img
           className="page-hero-bg"
-          src="https://roboticsro.cz/wp-content/uploads/2022/06/czech-republic-1798526-1024x683.jpg"
-          alt="Praha – sídlo Robotic s.r.o."
+          src="https://ocelis.cz/assets/images/frame-model.webp"
+          alt="Robotic s.r.o. – ocelové konstrukce a modulární domy"
         />
         <div className="page-hero-overlay" />
         <div className="container">

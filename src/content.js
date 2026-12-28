@@ -23,8 +23,8 @@ export const heroData = {
   title: 'Domy, které rostou s vámi.',
   subtitle:
     'Specializujeme se na návrh a výstavbu modulárních domů na klíč, zakázkovou výrobu ocelových konstrukcí, moderní fasádní obklady a komplexní technické realizace.',
-  image: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek1.jpg',
-  imageAlt: 'Moderní architektura a fasádní obklad realizovaný firmou Robotic s.r.o.',
+  image: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
+  imageAlt: 'Rodinný dům z ocelové konstrukce realizovaný na klíč',
   stats: [
     { value: '1–3 dny', label: 'Sestavení modulu na pozemku' },
     { value: '15+ let', label: 'Zkušeností ve stavebnictví a kovovýrobě' },
@@ -49,8 +49,8 @@ export const homeOverview = {
       'Interiéry na míru: schody, zaoblené bary, úložné stěny',
       'Návrh nejlepšího technického řešení na základě dlouholetých zkušeností',
     ],
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20200911_105735-scaled.jpg',
-    imageAlt: 'Zakázková výroba ocelových konstrukcí – interiérové schody',
+    image: 'https://ocelis.cz/assets/images/frame-model.webp',
+    imageAlt: 'Zakázková výroba ocelových konstrukcí – ocelový skelet domu',
   },
   areas: [
     {
@@ -124,68 +124,38 @@ export const galleryItems = [
     image: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
   },
   {
-    title: 'Ocelový skelet rodinného domu',
+    title: 'Montáž střešní ocelové konstrukce',
     category: 'Ocelové domy',
+    image: 'https://www.borabela.com/wp-content/uploads/2026/04/522427ca-6869-4cef-9621-f5c1f8625a18.jpg',
+  },
+  {
+    title: 'Ocelový skelet rodinného domu',
+    category: 'Ocelové konstrukce',
     image: 'https://www.borabela.com/wp-content/uploads/2026/04/50d85567-e0d2-4b69-a161-51e1262a5714.jpg',
   },
   {
     title: 'Montáž ocelové konstrukce domu',
-    category: 'Ocelové domy',
+    category: 'Ocelové konstrukce',
     image: 'https://ocelis.cz/assets/images/frame-model.webp',
   },
   {
-    title: 'Interiérové ocelové schody',
+    title: 'Interiérová ocelová konstrukce stěn',
     category: 'Ocelové konstrukce',
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20200911_105735-scaled.jpg',
+    image: 'https://www.borabela.com/wp-content/uploads/2026/04/43adc6d8-8d71-44c8-891a-263acc84576a.jpg',
   },
   {
-    title: 'Designové ocelové konzole',
+    title: 'Detail ukotvení ocelového rámu',
     category: 'Ocelové konstrukce',
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20210212_171951-1-2048x1536.jpg',
-  },
-  {
-    title: 'Zaoblený bar na míru',
-    category: 'Ocelové konstrukce',
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20210127_151519-2048x1536.jpg',
-  },
-  {
-    title: 'Úložná stěna do kanceláří',
-    category: 'Ocelové konstrukce',
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20201008_093255-–-kopie-2048x1536.jpg',
-  },
-  {
-    title: 'Moderní fasádní obklad',
-    category: 'Fasády',
-    image: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek2.jpg',
-  },
-  {
-    title: 'Architektonické detaily fasády',
-    category: 'Fasády',
-    image: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek4.jpg',
-  },
-  {
-    title: 'Střešní hydroizolace',
-    category: 'Hydroizolace',
-    image: 'https://roboticsro.cz/wp-content/uploads/2023/05/810-seda-1-1.jpg',
-  },
-  {
-    title: 'Hotová hydroizolace stavby',
-    category: 'Hydroizolace',
-    image: 'https://roboticsro.cz/wp-content/uploads/2023/05/featured_hydroceloploch-1084x653-1.jpg',
-  },
-  {
-    title: 'Realizace potrubí pro koupelnu',
-    category: 'Instalace',
-    image: 'https://roboticsro.cz/wp-content/uploads/2022/06/real-estate-6900977-2048x1366.jpg',
+    image: 'https://www.borabela.com/wp-content/uploads/2026/04/1.jpeg',
   },
 ];
 
 export const aboutData = {
   eyebrow: 'NÁŠ PŘÍBĚH',
   title: 'DOMY, KTERÉ ROSTOU S VÁMI',
-  heroImage: 'https://roboticsro.cz/wp-content/uploads/2022/06/IMG_20200805_153231-scaled.jpg',
+  heroImage: 'https://www.borabela.com/wp-content/uploads/2026/04/522427ca-6869-4cef-9621-f5c1f8625a18.jpg',
   storyImage: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
-  facadeImage: 'https://roboticsro.cz/wp-content/uploads/2026/02/Obrazek3.png',
+  facadeImage: 'https://www.borabela.com/wp-content/uploads/2026/04/50d85567-e0d2-4b69-a161-51e1262a5714.jpg',
   paragraphs: [
     'Robotic s.r.o. jsou českou firmou specializující se na návrh a výstavbu modulárních domů na klíč. Naše poslání je pomáhat rodinám k dostupnému bydlení, na které nemusí čekat roky. Plníme sny o vlastním bydlení, které spojuje moderní design, špičková a odolná technologie, funkčnost a udržitelnost.',
     'Naše domy jsou navrhovány tak, aby splňovaly nejvyšší standardy kvality a zároveň byly cenově dostupné. Využíváme moderní technologie a kvalitní materiály, díky čemuž dokážeme postavit dům v rekordním čase bez kompromisů na kvalitě.',
