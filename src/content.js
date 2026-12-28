@@ -1,3 +1,5 @@
+export const base = import.meta.env.BASE_URL;
+
 export const company = {
   name: 'Robotic s.r.o.',
   tagline: 'Řešení na míru',
@@ -180,6 +182,74 @@ export const aboutData = {
     {
       title: 'Transparentní realizace na klíč',
       text: 'Každý projekt začíná osobní prohlídkou, konzultací a jasnou cenovou nabídkou. Dodáváme na základě faktury s možností odpočtu DPH pro firmy.',
+    },
+  ],
+};
+
+export const steelBuildingsData = {
+  eyebrow: 'Ocelové budovy',
+  title: 'Ocelové domy a konstrukce na míru',
+  heroImage: 'https://www.borabela.com/wp-content/uploads/2026/04/Strecha-scaled.jpg',
+  lead: 'Navrhujeme a realizujeme moderní ocelové budovy, rodinné modulární domy na klíč i průmyslové ocelové konstrukce z certifikovaných materiálů.',
+  paragraphs: [
+    'Ocelová nosná konstrukce spojuje mimořádnou pevnost, přesnost výroby a rychlost montáže. Naše modulární a ocelové domy jsou na pozemku sestaveny během 1 až 3 dnů bez kompromisů na kvalitě či životnosti.',
+    'Ve vlastní dílně v Praze 9 vyrábíme také zakázkové ocelové konstrukce pro průmyslové provozy (střechy, podstavce, konzole) i moderní interiéry domácností a firem.',
+  ],
+  highlights: [
+    {
+      title: 'Přesná prefabrikace',
+      text: 'Tenkostěnné i těžké ocelové profily vyráběné s milimetrovou přesností pro rychlou montáž na stavbě.',
+    },
+    {
+      title: 'Rychlá realizace 1–3 dny',
+      text: 'Hrubá stavba a sestavení modulů na pozemku v rekordním čase bez zdlouhavých mokrých procesů.',
+    },
+    {
+      title: 'Dlouhá životnost a odolnost',
+      text: 'Pozinkovaná certifikovaná ocel od předních evropských výrobců zaručuje tvarovou stálost a bezpečnost.',
+    },
+  ],
+};
+
+export const insulationData = {
+  eyebrow: 'Izolace & Hydroizolace',
+  title: 'Hydroizolace a tepelná izolace staveb',
+  heroImage: `${base}images/izolace-3.jpg`,
+  mainText:
+    'Izolace proti vzlínající nebo naopak srážkové vlhkosti je důležitým prvkem, který je nutný pro dlouhodobou životnost stavby nebo zařízení. Díky naší více než 15 leté zkušenosti můžeme zaručit, že v tomto případě vyhovíme nejnáročnějším požadavkům.',
+  methods: [
+    {
+      title: 'Natírání gumoasfaltu',
+      text: 'Pružná hydroizolační ochrana základů, soklů a konstrukcí proti vzlínající zemní vlhkosti.',
+    },
+    {
+      title: 'Tepelná izolace fasád a stěn',
+      text: 'Komplexní zateplovací systémy obvodového pláště pro maximální energetickou úsporu budovy.',
+    },
+    {
+      title: 'Střešní a podkrovní izolace',
+      text: 'Profesionální zateplení a hydroizolace střech včetně stříkané pěnové izolace bez tepelných mostů.',
+    },
+    {
+      title: 'Nopové fólie a natavování pásů',
+      text: 'Spolehlivá ochrana spodní stavby proti srážkové i tlakové vodě s garancí dlouhé životnosti.',
+    },
+  ],
+  gallery: [
+    {
+      title: 'Systém zateplení obvodového zdiva',
+      category: 'Tepelná izolace',
+      image: `${base}images/izolace-1.jpg`,
+    },
+    {
+      title: 'Detail vícevrstvé izolace fasády a ostění',
+      category: 'Fasádní izolace',
+      image: `${base}images/izolace-2.jpg`,
+    },
+    {
+      title: 'Stříkaná tepelná izolace střešní konstrukce',
+      category: 'Střešní izolace',
+      image: `${base}images/izolace-3.jpg`,
     },
   ],
 };

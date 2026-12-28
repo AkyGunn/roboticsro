@@ -226,6 +226,153 @@ button {
   border-radius: 2px;
 }
 
+/* Sub-Navbar below main header (Ocelové budovy | Izolace) */
+.sub-nav-bar {
+  background: var(--dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.sub-nav-inner {
+  width: min(var(--max), calc(100% - 40px));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.sub-nav-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 16px;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.sub-nav-link:first-child {
+  border-right: 1px solid var(--line-dark);
+}
+
+.sub-nav-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.sub-nav-link.is-active {
+  color: #ffffff;
+  background: rgba(200, 106, 43, 0.16);
+}
+
+.sub-nav-link.is-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+.sub-nav-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.method-card {
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 10px;
+}
+
+.method-card h3 {
+  font-size: 1.24rem;
+}
+
+.method-card p {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.insulation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.insulation-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.insulation-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.insulation-card-media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #e9e7e2;
+}
+
+.insulation-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.insulation-card:hover .insulation-card-media img {
+  transform: scale(1.04);
+}
+
+.insulation-card-body {
+  padding: 18px 20px;
+  display: grid;
+  gap: 4px;
+}
+
+.insulation-card-body span {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.insulation-card-body strong {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.06rem;
+  color: var(--ink);
+}
+
 /* Shared Eyebrow & Buttons */
 .eyebrow {
   display: inline-flex;
@@ -1126,9 +1273,16 @@ button {
   .areas-grid,
   .gallery-grid,
   .why-grid,
+  .methods-grid,
+  .insulation-grid,
   .contact-grid-cards,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .sub-nav-link {
+    font-size: 0.86rem;
+    padding: 12px 10px;
   }
 
   .cta-band,
